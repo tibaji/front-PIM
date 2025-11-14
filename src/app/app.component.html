@@ -1,0 +1,67 @@
+<!-- app.component.html -->
+<div class="app-layout">
+  <div class="sacola-sidebar">
+    <div class="sacola-header">
+      <a routerLink="/inicio" class="sacola-brand">
+        <span class="sacola-logo-text">Sacola Cheia</span>
+      </a>
+    </div>
+
+    <div class="sacola-menu">
+      <div class="sacola-caption">MENU PRINCIPAL</div>
+      <a routerLink="/inicio" routerLinkActive="active" class="sacola-link">
+        <span class="sacola-icon">🏠</span>
+        <span>Início</span>
+      </a>
+
+      <div class="sacola-caption">ORÇAMENTOS</div>
+      <a routerLink="/orcamento/novo" routerLinkActive="active" class="sacola-link">
+        <span class="sacola-icon">📝</span>
+        <span>Novo</span>
+      </a>
+      <a routerLink="/orcamentos" routerLinkActive="active" class="sacola-link">
+        <span class="sacola-icon">💰</span>
+        <span>Gerenciar</span>
+      </a>
+
+      <div class="sacola-caption">CADASTROS</div>
+      <a routerLink="/cadastros/clientes" routerLinkActive="active" class="sacola-link">
+        <span class="sacola-icon">👥</span>
+        <span>Clientes</span>
+      </a>
+      <a routerLink="/cadastros/funcionarios" routerLinkActive="active" class="sacola-link">
+        <span class="sacola-icon">👔</span>
+        <span>Funcionários</span>
+      </a>
+      <a routerLink="/cadastros/produtos" routerLinkActive="active" class="sacola-link">
+        <span class="sacola-icon">🍎</span>
+        <span>Produtos</span>
+      </a>
+
+      <div class="sacola-caption">RELATÓRIOS</div>
+      <a routerLink="/relatorios/produtos" routerLinkActive="active" class="sacola-link">
+        <span class="sacola-icon">📊</span>
+        <span>Produtos</span>
+      </a>
+      <a routerLink="/relatorios/pedidos" routerLinkActive="active" class="sacola-link">
+        <span class="sacola-icon">📦</span>
+        <span>Pedidos</span>
+      </a>
+      <a routerLink="/relatorios/clientes" routerLinkActive="active" class="sacola-link">
+        <span class="sacola-icon">📋</span>
+        <span>Clientes</span>
+      </a>
+    </div>
+
+    <div class="sacola-footer">
+      <button (click)="logout()" class="btn-logout">
+        <span class="logout-icon">🚪</span>
+        Sair
+      </button>
+    </div>
+  </div>
+
+  <main class="main-content">
+    <router-outlet></router-outlet>
+  </main>
+</div>

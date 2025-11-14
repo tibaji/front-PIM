@@ -1,0 +1,75 @@
+<!-- nav-bar.component.html - VERSÃO CORRIGIDA -->
+<div class="sacola-sidebar">
+  
+  <!-- Logo -->
+  <div class="sacola-header">
+    <a routerLink="/inicio" class="sacola-brand">
+      <img 
+        src="/assets/images/logoPNG.png" 
+        alt="Sacola Cheia" 
+        class="sacola-logo-img"
+      />
+      <span class="sacola-logo-text">Sacola Cheia</span>
+    </a>
+  </div>
+
+  <!-- Menu -->
+  <div class="sacola-menu">
+    
+    <!-- Menu Principal -->
+    <div class="sacola-caption">MENU PRINCIPAL</div>
+    <a routerLink="/inicio" routerLinkActive="active" class="sacola-link">
+      <span class="sacola-icon">🏠</span>
+      <span>Início</span>
+    </a>
+
+    <!-- ORÇAMENTOS -->
+    <div class="sacola-caption">ORÇAMENTOS</div>
+    <a routerLink="/orcamento/novo" routerLinkActive="active" class="sacola-link">
+      <span class="sacola-icon">➕</span>
+      <span>Novo Orçamento</span>
+    </a>
+    <a routerLink="/orcamentos" routerLinkActive="active" class="sacola-link">
+      <span class="sacola-icon">💰</span>
+      <span>Gerenciar Orçamentos</span>
+    </a>
+    <a routerLink="/orcamento/taxa-entrega" routerLinkActive="active" class="sacola-link">
+      <span class="sacola-icon">🚚</span>
+      <span>Taxa de Entrega</span>
+    </a>
+    <a routerLink="/pedidos" routerLinkActive="active" class="sacola-link">
+      <span class="sacola-icon">🛒</span>
+      <span>Pedidos</span>
+    </a>
+
+    <!-- Cadastros -->
+    <div class="sacola-caption">CADASTROS</div>
+    <a routerLink="/cadastros/clientes" routerLinkActive="active" class="sacola-link">
+      <span class="sacola-icon">👥</span>
+      <span>Clientes</span>
+    </a>
+    <a routerLink="/cadastros/funcionarios" routerLinkActive="active" class="sacola-link">
+      <span class="sacola-icon">👔</span>
+      <span>Funcionários</span>
+    </a>
+    <a routerLink="/cadastros/produtos" routerLinkActive="active" class="sacola-link">
+      <span class="sacola-icon">📦</span>
+      <span>Produtos</span>
+    </a>
+
+    <!-- Relatórios -->
+    <div class="sacola-caption">RELATÓRIOS</div>
+    <a routerLink="/relatorios/produtos" routerLinkActive="active" class="sacola-link">
+      <span class="sacola-icon">📊</span>
+      <span>Relatório de Produtos</span>
+    </a>
+    <a routerLink="/relatorios/pedidos" routerLinkActive="active" class="sacola-link">
+      <span class="sacola-icon">📈</span>
+      <span>Relatório de Pedidos</span>
+    </a>
+    <a routerLink="/relatorios/clientes" routerLinkActive="active" class="sacola-link">
+      <span class="sacola-icon">📉</span>
+      <span>Relatório de Clientes</span>
+    </a>
+  </div>
+</div>
